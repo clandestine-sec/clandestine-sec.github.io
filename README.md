@@ -1,7 +1,7 @@
 # clandestine-sec.github.io
 
 open source architecture
-end to en encryption
+end to end encryption
 no meta data retention
 [ip address, timestamps, contact list, etc]
 no logs
