@@ -1,1 +1,10 @@
 # clandestine-sec.github.io
+
+open source architecture
+end to en encryption
+no meta data retention
+[ip address, timestamps, contact list, etc]
+no logs
+decentralized networks
+Ephemeral Messaging
+No Telemetry or Analytics
